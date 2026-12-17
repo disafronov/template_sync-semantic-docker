@@ -4,6 +4,7 @@ disafronov/etl-prometheus2clickhouse
 disafronov/github-invitations-reconciler
 disafronov/insister
 disafronov/kleidophoros
+disafronov/nginx-http2https-redirect
 disafronov/omniroute-linux-slim
 disafronov/openclaw-runtime
 disafronov/opencode-reconciler
