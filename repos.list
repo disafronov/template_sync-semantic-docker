@@ -1,8 +1,13 @@
 disafronov/dummy-backend
 disafronov/dummy-frontend
 disafronov/etl-prometheus2clickhouse
+disafronov/github-invitations-reconciler
 disafronov/insister
 disafronov/kleidophoros
+disafronov/omniroute-linux-slim
+disafronov/openclaw-runtime
+disafronov/opencode-reconciler
+disafronov/opencode-runtime
 disafronov/pachca-file-sender
 disafronov/semantic-release
 disafronov/skilled
