@@ -2,6 +2,7 @@ disafronov/dummy-backend
 disafronov/dummy-frontend
 disafronov/etl-prometheus2clickhouse
 disafronov/github-invitations-reconciler
+disafronov/godot-ci
 disafronov/insister
 disafronov/kleidophoros
 disafronov/nginx-http2https-redirect
