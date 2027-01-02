@@ -3,6 +3,8 @@ disafronov/dummy-frontend
 disafronov/etl-prometheus2clickhouse
 disafronov/github-invitations-reconciler
 disafronov/godot-ci
+disafronov/greed-is-not-good-client
+disafronov/greed-is-not-good-server
 disafronov/insister
 disafronov/kleidophoros
 disafronov/nginx-http2https-redirect
